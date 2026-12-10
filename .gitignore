@@ -1,0 +1,6 @@
+lazy-lock.json
+lazyvim.json
+.netrwhist
+*.swp
+init_bat.lua
+init_old.lua
